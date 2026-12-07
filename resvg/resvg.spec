@@ -4,7 +4,7 @@
 %global crate resvg
 
 Name:           resvg
-Version:        0.50.0
+Version:        0.51.0
 Release:        %autorelease
 Summary:        SVG rendering library
 
